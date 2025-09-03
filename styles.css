@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    
+}
+#navbar{
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    padding: .5rem 5rem;
+    box-shadow: 5px 5px 20px black;
+    background-color: black;
+}
+
+
+.navbar-brand{
+    font-size: 25px;
+    font-weight: 500;
+    color: #29f700 !important;
+
+
+
+}
+#navbarSupportedContent a {
+    color: #fff !important;
+    
+    
+}
+#navbarSupportedContent a {
+    color: #fff;
+    border-bottom: 2px solid transparent;
+}
+#navbarSupportedContent a:hover {
+    border-bottom: 2px soild #29f700;
+}
+#navbarSupportedContent button {
+    background-color: #29f700;
+}
+    
+section{
+    width: 100%;
+    min-height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+  
+#home{
+ background: url(image1/organce.jpg);
+    background-size:cover;
+    background-position:center;
+    flex-direction: column;
+    display: flex;
+ 
+     
+}
+#home h1{
+    font-size: 100px;
+    color: #ffffff;
+    letter-spacing: 3px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-shadow: 2px 1px 1px #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+#home p{
+
+    font-size:16px;
+    color: #fff;
+    text-shadow: 1px 1px 1px #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;    
+    
+}
+#home .input-group{
+    width: 40%;
+    height:45px;
+    
+}
+.btnsignin{
+    background: #29f700 !important;
+    width: 20%;
+    height:45px;
+    color: #fff;
+    border-color: #29f700 !important;
+    
+
+}
+#about{
+    background: linear-gradient(to right,#ea1d6f,#eb466f 100%);
+ 
+}
+#about h1{
+    font-weight: 800;
+    font-size: 50px;
+    color: #fff;
+}
+#about p{
+    color: #fff;
+}
+#about img{
+
+      width: 100%;
+    min-height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+#product{
+    background-color: #e5e5e5;
+    
+}
+#product h1{
+    font-size: 50px;
+    font-weight:700px;
+    letter-spacing: 2px;
+}
+#product img{
+    width: 200px;
+    height: 200px;
+}
+#card{
+  
+    background: #e5e5e5 !important;
+    border: none !important;
+    box-shadow: 15px 20px 20px black;
+    inset: 40px 4px 10px white;
+    border-radius: 20px !important;
+    overflow: hidden;
+    justify-content: center;
+    text-align: center;
+
+
+}
+.card img {
+    width: 100%;
+    height: 200px;   
+    object-fit: cover;
+  
+}
+#card body:hover{
+    box-shadow: 15px 20px 20px rgb(163, 49, 49);
+    inset: 40px 4px 10px rgb(255, 255, 255);
+
+}
+#contact img{
+    width: 100%;
+    height: 100%;
+}
+.box{
+    width: 80% !important;
+    margin-top: 10px;
+    margin: 100px;
+
+}
+form{
+    display: flex;
+    flex-direction: column;
+}
+#contact input{
+    margin: 10px 0;
+}
+#contact textarea{
+margin: 10px 0;
+}
+footer{
+    width: 100%;
+    background-color: black;
+    text-align: center;
+    color: white;
+
+  
+}
